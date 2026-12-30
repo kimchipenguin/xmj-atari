@@ -1,0 +1,9 @@
+.DS_Store
+*.ZIP
+*.APP
+*.TTP
+*.inf
+*.INF
+/dist/
+/atari/build/
+/atari/MAHJONG.RSC

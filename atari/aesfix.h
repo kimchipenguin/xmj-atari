@@ -1,0 +1,14 @@
+/*
+ * Workarounds for old AES versions (TOS 1.x - 4.x), taken from my other GEM
+ * programs.
+ */
+
+#ifndef AESFIX_H
+#define AESFIX_H
+
+#include <gem.h>
+
+/* let all USERDEF objects of a tree draw on our own stack */
+void aesfix_userdefs(OBJECT *tree);
+
+#endif
